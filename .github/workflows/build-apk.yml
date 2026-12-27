@@ -33,7 +33,10 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Install Android tools
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+  run: |
+    sdkmanager --list
+    sdkmanager "platforms;android-35"
+        
 
       - name: Extract project
         run: unzip -q MixxSumi-Quest3S-cloud-build.zip
