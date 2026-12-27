@@ -30,12 +30,13 @@ jobs:
           gradle-version: '8.7'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@
-      
-- name: Install Android tools
-  run: |
-    sdkmanager --list
-    sdkmanager "platforms;android-35"
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android tools
+        run: |
+          sdkmanager --list
+          sdkmanager "platforms;android-35"
+
       - name: Extract project
         run: unzip -q MixxSumi-Quest3S-cloud-build.zip
 
